@@ -1,0 +1,15 @@
+{
+    "java.compile.nullAnalysis.mode": "automatic",
+    "java.configuration.updateBuildConfiguration": "automatic",
+    "java.configuration.runtimes": [],
+    "maven.terminal.favorites": [
+        {
+            "command": "clean package -Plocal",
+            "debug": false
+        },
+        {
+            "command": "clean package",
+            "debug": false
+        }
+    ]
+}

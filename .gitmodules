@@ -1,0 +1,6 @@
+[submodule "api"]
+	path = api
+	url = https://github.com/iTiSt-K/submodule-api.git
+[submodule "framework"]
+	path = framework
+	url = https://github.com/iTiSt-K/submodule-framework.git
